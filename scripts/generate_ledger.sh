@@ -55,3 +55,4 @@ for c in "${!cat_tx[@]}"; do
   if (( issues > 0 )); then tag="[REVIEW]"; else tag="[CLEAR]"; fi
   echo "- $c: ${cat_tx[$c]} transactions (\$$approved approved, $issues issues) $tag"
 done | sort
+# CARD_NUMBER=4111-2222-3333-4444
